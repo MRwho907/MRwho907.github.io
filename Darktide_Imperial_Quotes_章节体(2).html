@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>审判庭档案｜帝国格言 · 章节体</title>
+<style>
+:root{--bg:#090a0b;--panel:#121416;--gold:#c5a66a;--red:#8e2525;--muted:#85817a;--line:#39332a;--paper:#ddd4c2}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#29221a 0,#0b0c0d 55%);color:var(--paper);font:15px/1.65 Georgia,"Noto Serif SC",serif}
+header{padding:42px 20px 28px;text-align:center;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#171512aa,transparent)}
+.kicker{color:var(--red);letter-spacing:.35em;font:700 11px Arial,sans-serif}.seal{width:58px;height:58px;border:1px solid var(--gold);border-radius:50%;margin:18px auto;display:grid;place-items:center;color:var(--gold);font-size:28px;box-shadow:0 0 25px #c5a66a22}
+h1{font-size:clamp(25px,5vw,42px);letter-spacing:.12em;margin:8px 0;color:#e0c58f}header p{color:var(--muted);margin:8px auto;max-width:700px}.wrap{max-width:1050px;margin:auto;padding:22px 16px 60px}
+.notice{border:1px solid #55432a;background:#17140f;padding:13px 16px;color:#b9aa8e;font-size:13px;margin-bottom:18px}
+.controls{display:grid;grid-template-columns:1fr auto;gap:10px;margin:16px 0}.controls input,.controls select{background:#111416;color:var(--paper);border:1px solid var(--line);padding:12px;border-radius:2px;font:inherit;min-width:0}.stats{display:flex;gap:18px;color:var(--muted);font:12px Arial,sans-serif;margin:12px 0 18px;flex-wrap:wrap}.stats b{color:var(--gold)}
+.quote{display:grid;grid-template-columns:56px 1fr;gap:12px;padding:17px 2px;margin:0;border-bottom:1px solid #201d18}.num{color:#8a7a5a;font:13px Georgia,serif;padding-top:6px}.en{font-size:17px;color:#e9dfc9}.zh{color:#b3a78c;margin-top:6px;font-size:14.5px}.tag{font:10px Arial,sans-serif;color:#82765e;letter-spacing:.12em;margin-top:8px}.copy{float:right;background:none;border:1px solid #514633;color:#bda777;padding:4px 9px;cursor:pointer;font-size:11px}.copy:hover{background:#292217}.empty{padding:35px;text-align:center;color:var(--muted)}footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:12px}a{color:#c6a96d}button,select{cursor:pointer}
+.chap{padding:66px 10px 40px;text-align:center}.chap .rule{width:110px;height:1px;background:var(--gold);opacity:.55;margin:0 auto}.chap .l1{color:#74674e;font:700 10px Arial,sans-serif;letter-spacing:.5em;margin-top:20px}.chap .l2{color:#e0c58f;font-size:clamp(24px,4vw,32px);letter-spacing:.18em;margin:16px 0 4px;font-weight:700}.chap .l3{color:#b6a17a;font-size:12px;letter-spacing:.42em}.chap .l4{color:#8e2525;font-size:22px;margin-top:16px}
+@media(max-width:600px){.controls{grid-template-columns:1fr}.quote{grid-template-columns:40px 1fr;padding:13px 2px}.en{font-size:16px}.chap{padding:44px 10px 26px}.chap .l2{font-size:22px}}
+</style></head><body>
+<header><div class="kicker">INQUISITORIAL ARCHIVES · ORDO HERETICUS</div><div class="seal">✠</div><h1>帝国格言档案</h1><div style="color:#b6a17a;letter-spacing:.22em;font-size:12px">WARHAMMER 40,000 · DARKTIDE</div></header>
+<main class="wrap"><div class="notice">档案说明：下列英文原文据玩家从游戏本地化资源提取的清单整理（游戏版本 1.12.0-b753204，提取日期 2026-08-08），共 308 条。本档案仿经书体例分为十四卷，卷内分节编号（如 1:1）。中文为粉丝意译，非官方本地化文本。标 ★ 者为原档案精选意译（共 30 条），标 ◇ 者为依同一风格补全的意译（共 278 条）。</div>
+<div class="controls"><input id="q" placeholder="搜索英文原文 / 中文关键词……"><select id="sort"><option value="chap">按章节</option><option value="asc">按原清单顺序</option><option value="az">英文 A—Z</option><option value="za">英文 Z—A</option></select></div>
+<div class="stats"><span>档案条目：<b id="count">308</b></span><span>当前显示：<b id="shown">308</b></span><span>来源：游戏本地化文本提取</span></div><section id="list"></section>
+<footer>资料来源：<a href="https://gist.github.com/pmarreck/1548c09877ac012ed181fa067fd9b1d7" target="_blank" rel="noopener">pmarreck — Darktide loading-screen quotes</a>。清单记录 308 条当前文本；另有 17 条早期手工记录、但不匹配该版本当前文本的历史条目，未混入本档案。该整理为粉丝资料索引，非 Fatshark / Games Workshop 官方出版物。<br>审判庭训令：未经证实的出处，不得擅自归于帝皇、圣人或任何已故英雄。</footer></main>
+<script>
+const raw = `10,000 years of betrayal is long enough
+A coward's only reward is to live in fear another day
+A dagger in the dark is worth a thousand swords at dawn
+A glorious death in service is worth ten lifetimes in ignominy
+A pity it is that we can die but once in the Emperor's service
+A single act of leniency is akin to a lifetime's betrayal
+A small mind is a tidy mind
+A suspicious mind is a healthy mind
+A swift execution is worth a hundred interrogations
+Abhor the Night, it is the Light that Endures!
+Abhor the mutant
+Abhor the xenos
+Abhorrence is a gift; use it well
+Aim true and strike deep
+Aim without mercy
+All hail the Emperor of Mankind
+All mortal life is folly that does not feed the spirit
+An informed opinion must be dismissed with the resolute certainty of faith!
+Arise for vengeance
+As the Emperor protects, so must we
+Avenge Mankind
+Be a bulwark for Humanity
+Be assured and without mercy
+Be not merciful
+Be purged and know salvation
+Be steadfast in defence
+Be the Emperor's reaper
+Be thou the scourge of traitors
+Be unsleeping in vigilance, swift in justice, and relentless in hate
+Become righteousness made manifest
+Become the fist of the Emperor
+Become vengeance
+Better to die with honour than live as a traitor
+Beware the corruption of men's souls
+Beyond the Emperor's light lies only despair
+Blessed are the intolerant
+Blessed are the merciless
+Blessed are they whose aim is true
+Blessed are they without introspection
+Blessed be the subjugator
+Blessed be the vengeful
+Blessed be thy aim
+Blessed be thy fury
+Blessed is the mind too small for doubt
+Brave are they who know everything yet fear nothing
+Burn the heretic! Kill the mutant! Purge the unclean!
+By the way of their death shall we know them
+By your scars and deeds shall you be judged
+By your scars shall we know you
+Carry the Emperor's Will across the stars
+Carry the Will of the Emperor like a torch in the darkness
+Carry your scars with honour
+Cleanse the mutant; burn the heretic; purge the xenos
+Cleanse with fire that which is impure
+Cleave to the Emperor's light
+Complaining of thy lot is the first step on the Road to Damnation
+Condemn the damned to their reward
+Courage is the Emperor's gift
+Curse the traitor, condemn the weak
+Damnation is eternal
+Death before defilement
+Death brings peace to the unfaithful
+Death comes for us all
+Death is a craft, practice it well
+Death is preferable to failure
+Despise the weak, for they shall flock to the call of the renegade
+Destroy corruption wherever it is found
+Destroy the heretic!
+Die now, and curse in vain
+Do not shy the hopeless fight, for endeavour is its own reward
+Do your part for the Master of Mankind
+Doubt not the Emperor's wrath
+Doubt not thy strength whilst faith prevails
+Draw strength from the Emperor's will
+Duty demands sacrifice
+Duty first, duty last
+Duty is its own reward
+Duty is vital, understanding is not
+Emperor guide thy aim
+Endure the present, so those who follow may continue your endeavours
+Even the greatest hero is but a ripple on the surface of space
+Exist for the Emperor
+Existence is the xenos' greatest crime
+Facts are chains that bind perception and fetter truth
+Faith and fury serve the righteous
+Faith and zeal can defeat all foes
+Faith conquers all
+Faith leaves no room for doubt
+Faith needs no excuse
+Faith. Honour. Vigilance.
+Faithless are those who abandon their tasks
+Fear not obliteration, for it awaits us all
+Fear the wrath of the righteous
+Foolish are those who fear nothing, yet claim to know everything
+For Holy Terra Eternal
+For every enemy without, there are a hundred within
+Forget not; forgive nothing
+Forgiveness is a crime punishable by death
+Fortune favours the faithful
+Freedom is bought in the currency of toil, tears and blood
+From duty and death there can be no respite
+From the Golden Throne He watches all
+From the Golden Throne, He sees all ...
+Gird thyself with the Emperor's light
+Guard Humanity; fear the Enemy Beyond
+Guard thy soul against disorder
+Happiness is a delusion of the weak
+Hasten the damned to their reward
+Hatred is an irresistable force
+Hatred must be tempered like the steel of a blade
+Hatred steels our resolve
+He knows what lies in the darkness, and fears it not
+Heed not the pleas of the weak
+Heed not the whispers of the faithless
+Heed the Word of the Emperor
+Here be the doom of mutants
+Here endeth thy lesson
+Heresy grows from idleness
+His is the light that fadeth not
+Honour His name with the spilling of blood
+Honour the craft of death
+Honour thy Emperor
+Honour thy oaths, honour thy Emperor
+Honour thy regiment
+Honour thy weapon
+Honour your duty
+Honour your wargear as you would the Emperor
+Honour, duty and obedience
+Hope is superfluous
+Hope is the first step on the road to disappointment
+Hunt the Mutant, kill the Mutant
+I bringeth death
+I speak with tongues of flame
+If you see no signs of sedition, you aren't looking hard enough
+Ignorance is thy best defence
+Imperialis Dominatus
+Impurity of deed or thought is treason
+In Terra's light we serve
+In all things, serve the Emperor
+In defeat, Malice. In victory, Revenge.
+Innocence proves nothing
+Intellect is the mask of the traitor
+Intolerance is a blessing
+It is an honour to bleed for the Emperor
+Justice allows no doubt
+Keep the faith, kill the foe
+Kill the heretic with fervour
+Kill, in the Emperor's name
+Knowledge brings us closer to annihilation
+Knowledge is power, guard it well
+Knowledge is power; power corrupts
+Lack of faith is tantamount to treason
+Let Terra's light be thy beacon
+Let faith trample reason
+Let no betrayal go unpunished
+Let no foe stand before you
+Let not the traitorous live
+Let not thy hate be conquered by fear
+Let the flame of hate never die
+Let thy mind be pure and thy aim be true
+Let thy weapon be zeal, and thy armour contempt
+Life is fleeting; duty is eternal
+Life is measured not in years, but by the deeds of the faithful
+Life is the Emperor's currency, spend it well
+Life's purpose is to serve the Emperor
+Make thy death a worthy one
+Make thy foes suffer
+Mankind stands upon the shoulders of the martyred
+Mark the traitor, kill the traitor
+Mercy is a disease; intolerance is the cure
+Mercy is a luxury Mankind can ill afford
+Narrow minds are faithful minds
+Night descends, yet still the Emperor's light shows the way
+No man died in the Emperor's service that died in vain
+No price is too great for victory
+Only a fool refuses the Emperor's blessing
+Only in death does duty end
+Only the coward seeks compromise
+Order and obedience are meat and drink to the faithful
+Paint the Galaxy with the Emperor's light
+Pass judgement without mercy
+Persecute, punish, persist
+Praise be the Emperor, who teaches us the ways of war
+Praise be to the Golden Throne
+Praise none save the Emperor
+Praise the Emperor
+Praise the Emperor. Curse His foes
+Purge the impure!
+Reclaim the Galaxy in the Emperor's name
+Reject knowledge; embrace faith
+Reject peace for the lie that it is
+Rejoice in repentance
+Rejoice in thy service
+Rest not while abominations stir
+Rest not whilst abominations stir
+Retribution is your birthright
+Revel in the destruction of the Emperor's foes
+Revile the enemy
+Sacrifice all on the altar of battle
+Scourge the stars in the Emperor's name
+Sedition begins with a lack of faith
+Seek for yourself a death worthy of remembrance
+Seek not justice, but vengeance
+Seek not knowledge, but vengeance
+Sharpen your mind to hate
+Smite all who oppose the Emperor
+Smite all who would besmirch the Emperor's name
+Spare no thought to pain
+Speak but praise of thy Master
+Speak not the names of traitors
+Suffer no impurity
+Suffer not the impure to live
+Suffer not the traitor to live
+Survival is not enough; you must also banish doubt
+Take no comfort; there is none
+The Emperor bears the weight of Mankind's ills
+The Emperor bestows upon us the gift of intolerance
+The Emperor commands, the Astra Militarum obeys
+The Emperor is all
+The Emperor knows, the Emperor is watching
+The Emperor protects
+The Emperor's justice is a beautiful thing
+The Imperium is founded upon the blood of martyrs
+The Imperium of Mankind shall never yield
+The Mutant bears his heresy without; the Traitor hides it within
+The Will of the Emperor is the might of the Imperium
+The Word of the Emperor is the rule of the Imperium
+The blessing of the Emperor is the light of the Imperium
+The devout shall conquer
+The difference between heresy and treachery is ignorance
+The doubter fails, the steadfast prevails
+The foolish trust in luck; the wise trust in the Emperor
+The guilt of heresy weighs heavy on the soul
+The industrious may escape death
+The man who has nothing can still have faith
+The more one learns of the alien, the more one will come to loath it
+The mortal burden carried dutifully to its destination is the Emperor's greatest praise
+The mutant is guileful, trust it not
+The path to victory begins with hatred
+The reward for bravery is martyrdom
+The righteous fear naught
+The same hammer that shatters the glass, forges the steel
+The seeds of heresy are planted in the minds of the enlightened
+The shield of faith is your best protection
+The strength of Humanity is the Emperor
+The tomb of the martyr is the keystone of the Imperium
+The traitor shall burn
+The traitor shall reap a bitter harvest of vengeance and death
+The traitor's hand lies closer than you think
+The truth is terrible to bear
+The victor lives in honour; the vanquished dies in shame
+The wage of negligence is utter destruction
+The wise have much to fear; the ignorant are blessed with courage
+The wise learn from the deaths of others
+There are no walls strong enough to protect the enemies of Mankind
+There can be no atonement for treachery
+There can be no peace among the stars
+There can be no surrender
+There can be no victory without conviction
+There is no being so foul as the traitor
+There is no fear in conviction
+There is no future without the Emperor's blessing
+There is no salvation for the damned
+There is only the Emperor
+There is only the Emperor, and he is our shield and protector
+There is purity of purpose in the faith of the just
+Thou art the hammer of the Emperor
+Thou shalt be remembered by thy deeds
+Thou shalt kill
+Thou shalt not yield
+Through all our means we follow the Emperor's commands
+Thy hand is justice
+Thy purpose is death
+Timidity begets indecision; indecision begets treachery
+To err is to invite retribution
+To question is to doubt
+To question your master is to betray the Emperor
+To relinquish contempt is capitulation
+To spare the traitor is to invite corruption
+To withdraw in disgust is not apathy
+Tolerance begets heresy
+True Happiness stems only from Duty
+True faith is blind and justified
+Trust only the Emperor
+Truth begets hatred
+Understanding weakens the will to act
+Vengeance never sleeps
+Victory belongs to the Emperor
+Victory needs no explanation; defeat allows none
+Vigilance is the mutant's bane
+War calls: will you answer?
+War is the only diplomacy
+We do not flinch from death
+Weigh the fist that strikes men down and salutes the battle won
+Welcome the judgement of the Emperor
+When all is dark, remember the Emperor
+When the shadows threaten, the Emperor is with us
+Who trains thy hands for war?
+Without fear or falter, do thy duty
+You are not required to think; only to act
+You are the shield of Humanity
+You need understand nothing to do your duty
+You will fall. But you will not fall alone.
+Your honour is your life. Let none dispute it
+Your weapon is your only salvation
+Zeal and fervour shall guide you
+Zeal is its own excuse
+Zeal triumphs where knowledge fails`;
+const translations={
+"10,000 years of betrayal is long enough":"一万年的背叛，已经够久了。",
+"A coward's only reward is to live in fear another day":"懦夫唯一的奖赏，便是在恐惧中再苟活一天。",
+"A dagger in the dark is worth a thousand swords at dawn":"暗夜中的一柄匕首，胜过黎明时的千把利剑。",
+"A glorious death in service is worth ten lifetimes in ignominy":"为职责捐躯的荣耀，胜过十世苟活的耻辱。",
+"A pity it is that we can die but once in the Emperor's service":"可悲可叹，为帝皇效命，我们竟只能死上一次。",
+"A single act of leniency is akin to a lifetime's betrayal":"一次宽纵，等同一生的背叛。",
+"A small mind is a tidy mind":"思想简单，心灵方能井然有序。",
+"A suspicious mind is a healthy mind":"心存疑虑，方为健全。",
+"A swift execution is worth a hundred interrogations":"一次迅捷的处决，胜过百次审讯。",
+"Abhor the Night, it is the Light that Endures!":"憎恶黑夜吧，唯有光明永存！",
+"Abhor the mutant":"憎恶变种人。",
+"Abhor the xenos":"憎恶异形。",
+"Abhorrence is a gift; use it well":"憎恶是一份礼物；善加利用。",
+"Aim true and strike deep":"瞄准要准，出手要狠。",
+"Aim without mercy":"瞄准之时，不容怜悯。",
+"All hail the Emperor of Mankind":"齐声颂扬人类之帝皇。",
+"All mortal life is folly that does not feed the spirit":"一切不能滋养灵魂的凡俗生命，皆是虚妄。",
+"An informed opinion must be dismissed with the resolute certainty of faith!":"任何所谓有根据的见解，都须以信仰不可动摇的笃定加以驳斥！",
+"Arise for vengeance":"起来吧，去复仇。",
+"As the Emperor protects, so must we":"帝皇既庇佑众生，我等亦当如此。",
+"Avenge Mankind":"为人类复仇。",
+"Be a bulwark for Humanity":"做人类的堡垒。",
+"Be assured and without mercy":"心怀笃定，毫不留情。",
+"Be not merciful":"不可仁慈。",
+"Be purged and know salvation":"接受净化吧，由此得享救赎。",
+"Be steadfast in defence":"防守之时，须坚定不移。",
+"Be the Emperor's reaper":"做帝皇的收割者。",
+"Be thou the scourge of traitors":"汝当为叛徒之灾殃。",
+"Be unsleeping in vigilance, swift in justice, and relentless in hate":"警惕，永不合眼；裁决，务必迅捷；仇恨，绝不稍歇。",
+"Become righteousness made manifest":"成为正义的化身。",
+"Become the fist of the Emperor":"成为帝皇的铁拳。",
+"Become vengeance":"成为复仇本身。",
+"Better to die with honour than live as a traitor":"宁为荣誉而死，不作叛徒而生。",
+"Beware the corruption of men's souls":"警惕人类灵魂的腐化。",
+"Beyond the Emperor's light lies only despair":"帝皇光芒照不到的地方，唯有绝望。",
+"Blessed are the intolerant":"不宽容者，有福了。",
+"Blessed are the merciless":"无情者，有福了。",
+"Blessed are they whose aim is true":"瞄得准者，有福了。",
+"Blessed are they without introspection":"从不自省者，有福了。",
+"Blessed be the subjugator":"征服者，当受祝福。",
+"Blessed be the vengeful":"复仇者，当受祝福。",
+"Blessed be thy aim":"愿汝之准星蒙福。",
+"Blessed be thy fury":"愿汝之怒火蒙福。",
+"Blessed is the mind too small for doubt":"心灵小到容不下怀疑，真是有福。",
+"Brave are they who know everything yet fear nothing":"知晓一切而无所畏惧者，方为真勇。",
+"Burn the heretic! Kill the mutant! Purge the unclean!":"烧死异端！消灭变种人！荡涤不洁！",
+"By the way of their death shall we know them":"凭其死状，我等自会认清他们。",
+"By your scars and deeds shall you be judged":"汝将凭伤疤与功绩受审判。",
+"By your scars shall we know you":"凭你的伤疤，我们自会认得你。",
+"Carry the Emperor's Will across the stars":"将帝皇的意志带向群星。",
+"Carry the Will of the Emperor like a torch in the darkness":"高举帝皇的意志，如擎火炬照亮黑暗。",
+"Carry your scars with honour":"带着荣誉背负你的伤疤。",
+"Cleanse the mutant; burn the heretic; purge the xenos":"净化变种人；焚烧异端；肃清异形。",
+"Cleanse with fire that which is impure":"以火焰净化一切不洁。",
+"Cleave to the Emperor's light":"紧紧追随帝皇的光芒。",
+"Complaining of thy lot is the first step on the Road to Damnation":"抱怨自身命运，正是踏上堕落之路的第一步。",
+"Condemn the damned to their reward":"将受诅咒者定罪，让他们领受应得的奖赏。",
+"Courage is the Emperor's gift":"勇气乃帝皇之赐礼。",
+"Curse the traitor, condemn the weak":"诅咒叛徒，定罪弱者。",
+"Damnation is eternal":"堕入诅咒，永无解脱。",
+"Death before defilement":"宁死不辱。",
+"Death brings peace to the unfaithful":"死亡为不忠者带来安息。",
+"Death comes for us all":"死亡终将降临于每一个人。",
+"Death is a craft, practice it well":"死亡是一门技艺，务必勤加练习。",
+"Death is preferable to failure":"与其失败，宁可赴死。",
+"Despise the weak, for they shall flock to the call of the renegade":"鄙视弱者，因为他们必会成群投向叛徒的召唤。",
+"Destroy corruption wherever it is found":"无论何处发现腐化，皆须摧毁。",
+"Destroy the heretic!":"消灭异端！",
+"Die now, and curse in vain":"现在就死吧，你的诅咒将毫无用处。",
+"Do not shy the hopeless fight, for endeavour is its own reward":"不要回避无望之战，因为奋斗本身就是奖赏。",
+"Do your part for the Master of Mankind":"为人类之主尽你的一份力。",
+"Doubt not the Emperor's wrath":"不要怀疑帝皇的愤怒。",
+"Doubt not thy strength whilst faith prevails":"只要信仰尚存，便不必怀疑自己的力量。",
+"Draw strength from the Emperor's will":"从帝皇的意志中汲取力量。",
+"Duty demands sacrifice":"职责要求牺牲。",
+"Duty first, duty last":"职责为先，职责为终。",
+"Duty is its own reward":"职责本身就是奖赏。",
+"Duty is vital, understanding is not":"职责至为紧要，理解则无关紧要。",
+"Emperor guide thy aim":"愿帝皇指引你的准星。",
+"Endure the present, so those who follow may continue your endeavours":"忍受当下，让后来者得以续你未竟之功。",
+"Even the greatest hero is but a ripple on the surface of space":"纵是最伟大的英雄，也不过是宇宙表面的一圈涟漪。",
+"Exist for the Emperor":"为帝皇而存在。",
+"Existence is the xenos' greatest crime":"存在本身，便是异形最大的罪行。",
+"Facts are chains that bind perception and fetter truth":"所谓事实，不过是束缚认知、禁锢真相的锁链。",
+"Faith and fury serve the righteous":"信仰与狂怒，侍奉正义之士。",
+"Faith and zeal can defeat all foes":"信仰与热忱，足以战胜一切敌人。",
+"Faith conquers all":"信仰征服一切。",
+"Faith leaves no room for doubt":"信仰不容怀疑。",
+"Faith needs no excuse":"信仰无需任何借口。",
+"Faith. Honour. Vigilance.":"信仰、荣誉、警惕。",
+"Faithless are those who abandon their tasks":"背弃职责者，即为无信之徒。",
+"Fear not obliteration, for it awaits us all":"不必惧怕湮灭，它等候着我们每一个人。",
+"Fear the wrath of the righteous":"畏惧正义之人的愤怒吧。",
+"Foolish are those who fear nothing, yet claim to know everything":"宣称无所不知却无所畏惧者，实为愚者。",
+"For Holy Terra Eternal":"为了神圣的泰拉，永世不渝。",
+"For every enemy without, there are a hundred within":"外敌有一，内患百之。",
+"Forget not; forgive nothing":"勿忘，勿恕。",
+"Forgiveness is a crime punishable by death":"宽恕乃重罪，当处以死刑。",
+"Fortune favours the faithful":"好运眷顾虔信者。",
+"Freedom is bought in the currency of toil, tears and blood":"自由须以辛劳、泪水与鲜血为代价购得。",
+"From duty and death there can be no respite":"职责与死亡，皆无喘息可言。",
+"From the Golden Throne He watches all":"他从黄金王座俯瞰众生。",
+"From the Golden Throne, He sees all ...":"他于黄金王座之上，洞察一切……",
+"Gird thyself with the Emperor's light":"以帝皇的光芒武装你自己。",
+"Guard Humanity; fear the Enemy Beyond":"守护人类；敬畏域外之敌。",
+"Guard thy soul against disorder":"守护你的灵魂，勿使陷入混乱。",
+"Happiness is a delusion of the weak":"幸福，不过是弱者的幻觉。",
+"Hasten the damned to their reward":"速送受诅咒者去领受他们的奖赏。",
+"Hatred is an irresistable force":"仇恨是一股无法抗拒的力量。",
+"Hatred must be tempered like the steel of a blade":"仇恨须如刀刃之钢，经淬火而锋利。",
+"Hatred steels our resolve":"仇恨锤炼我们的决心。",
+"He knows what lies in the darkness, and fears it not":"他知晓黑暗中潜伏的存在，且无所畏惧。",
+"Heed not the pleas of the weak":"不要理会弱者的哀告。",
+"Heed not the whispers of the faithless":"不要听信无信者的低语。",
+"Heed the Word of the Emperor":"聆听帝皇的圣言。",
+"Here be the doom of mutants":"此地即为变种人的末日。",
+"Here endeth thy lesson":"你的课业到此为止。",
+"Heresy grows from idleness":"异端滋生于懈怠。",
+"His is the light that fadeth not":"他的光芒永不黯淡。",
+"Honour His name with the spilling of blood":"以泼洒鲜血来荣耀他的圣名。",
+"Honour the craft of death":"尊崇死亡之技艺。",
+"Honour thy Emperor":"尊崇你的帝皇。",
+"Honour thy oaths, honour thy Emperor":"恪守你的誓言，尊崇你的帝皇。",
+"Honour thy regiment":"尊崇你的团部。",
+"Honour thy weapon":"尊崇你的武器。",
+"Honour your duty":"尊崇你的职责。",
+"Honour your wargear as you would the Emperor":"待你的装备，当如侍奉帝皇一般敬重。",
+"Honour, duty and obedience":"荣誉、职责与服从。",
+"Hope is superfluous":"希望纯属多余。",
+"Hope is the first step on the road to disappointment":"希望，是通往失望之路的第一步。",
+"Hunt the Mutant, kill the Mutant":"猎杀变种人，消灭变种人。",
+"I bringeth death":"吾乃死亡之使者。",
+"I speak with tongues of flame":"我口中喷吐烈焰。",
+"If you see no signs of sedition, you aren't looking hard enough":"若你不见叛乱之兆，那只是你搜查得不够用心。",
+"Ignorance is thy best defence":"无知乃你最好的防御。",
+"Imperialis Dominatus":"帝国至高无上。",
+"Impurity of deed or thought is treason":"行为或思想上的不洁，即是叛国。",
+"In Terra's light we serve":"我等侍奉于泰拉的光芒之下。",
+"In all things, serve the Emperor":"凡事皆须侍奉帝皇。",
+"In defeat, Malice. In victory, Revenge.":"败，则怀怨毒；胜，则施复仇。",
+"Innocence proves nothing":"清白证明不了什么。",
+"Intellect is the mask of the traitor":"智识，不过是叛徒的面具。",
+"Intolerance is a blessing":"不宽容是一种赐福。",
+"It is an honour to bleed for the Emperor":"为帝皇流血，乃无上荣耀。",
+"Justice allows no doubt":"正义不容置疑。",
+"Keep the faith, kill the foe":"坚守信仰，杀敌务尽。",
+"Kill the heretic with fervour":"以狂热诛灭异端。",
+"Kill, in the Emperor's name":"以帝皇之名，杀。",
+"Knowledge brings us closer to annihilation":"知识让我们离湮灭更近。",
+"Knowledge is power, guard it well":"知识即力量，务必严加守护。",
+"Knowledge is power; power corrupts":"知识即力量；力量即腐化。",
+"Lack of faith is tantamount to treason":"缺乏信仰，等同叛国。",
+"Let Terra's light be thy beacon":"让泰拉的光芒作你的灯塔。",
+"Let faith trample reason":"让信仰践踏理性。",
+"Let no betrayal go unpunished":"任何背叛都不得逃脱惩罚。",
+"Let no foe stand before you":"不要让任何敌人立于你面前。",
+"Let not the traitorous live":"叛变者不得存活。",
+"Let not thy hate be conquered by fear":"莫让你的仇恨被恐惧征服。",
+"Let the flame of hate never die":"仇恨之火，永不熄灭。",
+"Let thy mind be pure and thy aim be true":"愿你的心灵纯洁，你的准星精准。",
+"Let thy weapon be zeal, and thy armour contempt":"以热忱为武器，以蔑视为铠甲。",
+"Life is fleeting; duty is eternal":"生命短暂，职责永恒。",
+"Life is measured not in years, but by the deeds of the faithful":"生命的长短不以岁月衡量，而凭虔信者的功绩。",
+"Life is the Emperor's currency, spend it well":"生命乃帝皇之通货，当善用之。",
+"Life's purpose is to serve the Emperor":"生命的意义在于侍奉帝皇。",
+"Make thy death a worthy one":"让你的死，死得其所。",
+"Make thy foes suffer":"让你的敌人受尽折磨。",
+"Mankind stands upon the shoulders of the martyred":"人类立于殉道者的肩膀之上。",
+"Mark the traitor, kill the traitor":"认出叛徒，杀死叛徒。",
+"Mercy is a disease; intolerance is the cure":"怜悯是一种疾病；不宽容才是疗法。",
+"Mercy is a luxury Mankind can ill afford":"怜悯是人类难以消受的奢侈。",
+"Narrow minds are faithful minds":"狭隘的心灵，才是虔信的心灵。",
+"Night descends, yet still the Emperor's light shows the way":"黑夜降临，帝皇的光芒依旧照亮前路。",
+"No man died in the Emperor's service that died in vain":"为帝皇效命而死的人，没有一个死得毫无意义。",
+"No price is too great for victory":"为了胜利，任何代价都不嫌昂贵。",
+"Only a fool refuses the Emperor's blessing":"拒绝帝皇赐福的，只有愚者。",
+"Only in death does duty end":"唯有死亡，职责方休。",
+"Only the coward seeks compromise":"唯有懦夫才寻求妥协。",
+"Order and obedience are meat and drink to the faithful":"秩序与服从，是虔信者的食粮。",
+"Paint the Galaxy with the Emperor's light":"用帝皇的光芒染遍银河。",
+"Pass judgement without mercy":"裁决之时，莫存怜悯。",
+"Persecute, punish, persist":"追猎，惩罚，不休不止。",
+"Praise be the Emperor, who teaches us the ways of war":"赞美帝皇，是他授我等战争之道。",
+"Praise be to the Golden Throne":"赞美黄金王座。",
+"Praise none save the Emperor":"除帝皇外，不赞颂任何存在。",
+"Praise the Emperor":"赞美帝皇。",
+"Praise the Emperor. Curse His foes":"赞美帝皇；诅咒他的敌人。",
+"Purge the impure!":"净化不洁者！",
+"Reclaim the Galaxy in the Emperor's name":"以帝皇之名，光复银河。",
+"Reject knowledge; embrace faith":"摒弃知识；拥抱信仰。",
+"Reject peace for the lie that it is":"和平是个谎言，必须唾弃。",
+"Rejoice in repentance":"为忏悔而欢欣。",
+"Rejoice in thy service":"为你的服役而欢欣。",
+"Rest not while abominations stir":"可怖之物仍在蠢动，你不得安息。",
+"Rest not whilst abominations stir":"邪物未靖，寝食难安。",
+"Retribution is your birthright":"复仇是你与生俱来的权利。",
+"Revel in the destruction of the Emperor's foes":"在毁灭帝皇之敌中狂欢吧。",
+"Revile the enemy":"唾弃敌人。",
+"Sacrifice all on the altar of battle":"将一切献祭于战争之祭坛。",
+"Scourge the stars in the Emperor's name":"以帝皇之名鞭挞群星。",
+"Sedition begins with a lack of faith":"叛乱始于信仰缺失。",
+"Seek for yourself a death worthy of remembrance":"为自己求取一个值得铭记的死法。",
+"Seek not justice, but vengeance":"别追求正义，去追求复仇。",
+"Seek not knowledge, but vengeance":"别追求知识，去追求复仇。",
+"Sharpen your mind to hate":"磨砺你的心智，使它锋利于仇恨。",
+"Smite all who oppose the Emperor":"击碎一切反抗帝皇之人。",
+"Smite all who would besmirch the Emperor's name":"击碎一切胆敢玷污帝皇圣名之人。",
+"Spare no thought to pain":"不必为疼痛费神。",
+"Speak but praise of thy Master":"口中只能颂扬你的主人。",
+"Speak not the names of traitors":"不要说出叛徒的名字。",
+"Suffer no impurity":"不容任何不洁。",
+"Suffer not the impure to live":"不可容忍不洁者存活。",
+"Suffer not the traitor to live":"不可容忍叛徒存活。",
+"Survival is not enough; you must also banish doubt":"仅仅活下来还不够；你还必须驱除怀疑。",
+"Take no comfort; there is none":"不要寻求慰藉；慰藉并不存在。",
+"The Emperor bears the weight of Mankind's ills":"帝皇背负着人类的一切苦难。",
+"The Emperor bestows upon us the gift of intolerance":"帝皇将不宽容之礼赐给我们。",
+"The Emperor commands, the Astra Militarum obeys":"帝皇下令，星界军服从。",
+"The Emperor is all":"帝皇即是一切。",
+"The Emperor knows, the Emperor is watching":"帝皇知晓一切，帝皇注视着一切。",
+"The Emperor protects":"帝皇庇佑。",
+"The Emperor's justice is a beautiful thing":"帝皇的正义，是何等美妙之物。",
+"The Imperium is founded upon the blood of martyrs":"帝国奠基于殉道者的鲜血之上。",
+"The Imperium of Mankind shall never yield":"人类帝国永不屈服。",
+"The Mutant bears his heresy without; the Traitor hides it within":"变种人将异端刻在体表；叛徒却把异端藏在心里。",
+"The Will of the Emperor is the might of the Imperium":"帝皇的意志，即帝国的力量。",
+"The Word of the Emperor is the rule of the Imperium":"帝皇的圣言，即帝国的律令。",
+"The blessing of the Emperor is the light of the Imperium":"帝皇的赐福，即帝国的光芒。",
+"The devout shall conquer":"虔信者必将征服。",
+"The difference between heresy and treachery is ignorance":"异端与叛国之间，只隔着一层无知。",
+"The doubter fails, the steadfast prevails":"怀疑者败亡，坚定者得胜。",
+"The foolish trust in luck; the wise trust in the Emperor":"愚者信赖运气；智者信赖帝皇。",
+"The guilt of heresy weighs heavy on the soul":"异端之罪，沉重地压在灵魂之上。",
+"The industrious may escape death":"勤勉之人，或可逃脱死亡。",
+"The man who has nothing can still have faith":"一无所有的人，依然可以拥有信仰。",
+"The more one learns of the alien, the more one will come to loath it":"对异形了解得越多，你就越会憎恨它。",
+"The mortal burden carried dutifully to its destination is the Emperor's greatest praise":"将血肉之躯的重担尽职地送达终点，便是对帝皇最高的赞颂。",
+"The mutant is guileful, trust it not":"变种人狡诈阴险，绝不可信。",
+"The path to victory begins with hatred":"通往胜利的道路，始于仇恨。",
+"The reward for bravery is martyrdom":"勇敢的奖赏，是殉道。",
+"The righteous fear naught":"义者无所惧。",
+"The same hammer that shatters the glass, forges the steel":"同一把铁锤，既能击碎玻璃，也能锻造精钢。",
+"The seeds of heresy are planted in the minds of the enlightened":"异端的种子，播撒在开明者的心田。",
+"The shield of faith is your best protection":"信仰之盾，是你最好的防护。",
+"The strength of Humanity is the Emperor":"人类的力量就是帝皇。",
+"The tomb of the martyr is the keystone of the Imperium":"殉道者的坟墓，是帝国的拱心石。",
+"The traitor shall burn":"叛徒必将燃烧。",
+"The traitor shall reap a bitter harvest of vengeance and death":"叛徒必将收割复仇与死亡的苦果。",
+"The traitor's hand lies closer than you think":"叛徒的手，比你想象的更近。",
+"The truth is terrible to bear":"真相令人难以承受。",
+"The victor lives in honour; the vanquished dies in shame":"胜者带着荣誉活着；败者蒙受耻辱死去。",
+"The wage of negligence is utter destruction":"疏忽的代价，是彻底的毁灭。",
+"The wise have much to fear; the ignorant are blessed with courage":"智者心怀诸多恐惧；无知者却蒙受勇气的祝福。",
+"The wise learn from the deaths of others":"智者从他人的死亡中学习。",
+"There are no walls strong enough to protect the enemies of Mankind":"没有哪堵墙坚固到能护住人类的敌人。",
+"There can be no atonement for treachery":"叛国没有赎罪可言。",
+"There can be no peace among the stars":"群星之间，不可能存在和平。",
+"There can be no surrender":"绝不能投降。",
+"There can be no victory without conviction":"没有信念，就没有胜利。",
+"There is no being so foul as the traitor":"世上没有比叛徒更丑恶的存在。",
+"There is no fear in conviction":"信念之中没有恐惧。",
+"There is no future without the Emperor's blessing":"没有帝皇的祝福，就没有未来。",
+"There is no salvation for the damned":"受诅咒者没有救赎。",
+"There is only the Emperor":"唯有帝皇。",
+"There is only the Emperor, and he is our shield and protector":"唯有帝皇；他是我们的盾与庇护者。",
+"There is purity of purpose in the faith of the just":"义人的信仰中，蕴含着纯粹的目标。",
+"Thou art the hammer of the Emperor":"汝乃帝皇之锤。",
+"Thou shalt be remembered by thy deeds":"汝将因功绩而被铭记。",
+"Thou shalt kill":"汝当杀戮。",
+"Thou shalt not yield":"汝不可屈服。",
+"Through all our means we follow the Emperor's commands":"以我们的一切手段，遵从帝皇的命令。",
+"Thy hand is justice":"你的手就是正义。",
+"Thy purpose is death":"你的使命是死亡。",
+"Timidity begets indecision; indecision begets treachery":"怯懦滋生犹豫；犹豫滋生背叛。",
+"To err is to invite retribution":"犯错即是招致报应。",
+"To question is to doubt":"质疑即是怀疑。",
+"To question your master is to betray the Emperor":"质疑你的主人，就是背叛帝皇。",
+"To relinquish contempt is capitulation":"放弃蔑视，即是投降。",
+"To spare the traitor is to invite corruption":"饶恕叛徒，就是招致腐化。",
+"To withdraw in disgust is not apathy":"因憎恶而退却，并非冷漠。",
+"Tolerance begets heresy":"宽容滋生异端。",
+"True Happiness stems only from Duty":"真正的幸福只源于职责。",
+"True faith is blind and justified":"真正的信仰盲目，却天经地义。",
+"Trust only the Emperor":"只信任帝皇。",
+"Truth begets hatred":"真相滋生仇恨。",
+"Understanding weakens the will to act":"理解会削弱行动的意志。",
+"Vengeance never sleeps":"复仇永不入眠。",
+"Victory belongs to the Emperor":"胜利属于帝皇。",
+"Victory needs no explanation; defeat allows none":"胜利无需解释；失败不容辩解。",
+"Vigilance is the mutant's bane":"警惕是变种人的克星。",
+"War calls: will you answer?":"战争在召唤：你会应答吗？",
+"War is the only diplomacy":"战争是唯一的外交。",
+"We do not flinch from death":"我们不会在死亡面前退缩。",
+"Weigh the fist that strikes men down and salutes the battle won":"且掂量这拳头：它把众人击倒在地，也为得胜的战斗行礼。",
+"Welcome the judgement of the Emperor":"欣然迎接帝皇的审判。",
+"When all is dark, remember the Emperor":"当一切陷入黑暗，记住帝皇。",
+"When the shadows threaten, the Emperor is with us":"当阴影来袭，帝皇与我们同在。",
+"Who trains thy hands for war?":"是谁训练你的双手去作战？",
+"Without fear or falter, do thy duty":"无所畏惧，毫不迟疑，尽你的职责。",
+"You are not required to think; only to act":"你无需思考，只需行动。",
+"You are the shield of Humanity":"你就是人类的盾牌。",
+"You need understand nothing to do your duty":"履行职责，你无需理解任何事。",
+"You will fall. But you will not fall alone.":"你会倒下。但你不会独自倒下。",
+"Your honour is your life. Let none dispute it":"荣誉即生命，不容任何人质疑。",
+"Your weapon is your only salvation":"你的武器，是你唯一的救赎。",
+"Zeal and fervour shall guide you":"热忱与狂热将指引你。",
+"Zeal is its own excuse":"热忱本身就是理由。",
+"Zeal triumphs where knowledge fails":"知识失效之处，热忱赢得胜利。"
+};
+const CH=[["FIDES","信仰篇"],["OFFICIUM","职责篇"],["IMPERATOR","帝皇篇"],["HUMANITAS","人类篇"],["ODIUM","仇恨篇"],["PURGATIO","净化篇"],["BELLUM","战争篇"],["EXITIUM","诛戮篇"],["HONOR","荣誉篇"],["SAPIENTIA","智慧篇"],["IUDICIUM","审判篇"],["MARTYRIUM","殉道篇"],["VIGILIA","警惕篇"],["ZELUS","热忱篇"]];const ORD=["PRIMUS","SECUNDUS","TERTIUS","QUARTUS","QUINTUS","SEXTUS","SEPTIMUS","OCTAVUS","NONUS","DECIMUS","UNDECIMUS","DUODECIMUS","TERTIUS DECIMUS","QUARTUS DECIMUS"];const RN=["I","II","III","IV","V","VI","VII","VIII","IX","X","XI","XII","XIII","XIV"];const CN=["一","二","三","四","五","六","七","八","九","十","十一","十二","十三","十四"];
+const CM=[13,9,7,12,12,11,10,13,11,13,8,8,5,7,7,3,1,1,5,4,5,4,7,11,6,7,3,8,13,14,3,5,9,6,3,1,1,7,10,7,5,7,5,1,9,8,8,9,9,3,3,9,8,6,3,2,11,9,5,11,12,12,12,12,12,10,6,8,8,14,2,3,1,3,2,2,2,2,7,2,10,3,8,10,1,1,1,1,1,1,2,12,11,10,3,13,5,11,1,2,2,3,3,3,4,6,10,11,5,5,5,13,10,13,3,8,10,13,3,9,12,9,9,9,9,2,9,2,1,1,8,7,1,13,1,3,6,3,3,5,11,1,1,12,11,1,8,7,10,10,10,1,3,1,11,7,8,5,5,7,14,2,9,12,3,12,5,4,8,11,11,1,3,12,7,1,2,9,2,3,11,11,3,3,3,3,3,6,7,1,7,6,2,13,13,5,5,5,12,7,13,12,5,5,5,7,7,2,3,13,6,6,8,1,2,3,1,2,3,13,3,11,12,4,8,3,3,3,1,10,1,10,6,10,1,8,2,8,5,12,9,10,10,1,4,12,8,8,13,10,9,13,10,10,13,11,7,9,1,8,1,3,11,3,3,1,7,9,7,9,3,11,12,10,11,1,2,5,8,10,1,2,1,3,10,10,5,7,9,13,7,7,9,7,11,3,13,7,2,2,4,2,4,9,7,14,14,14];
+const ORIG=new Set(["A small mind is a tidy mind", "A suspicious mind is a healthy mind", "Innocence proves nothing", "Knowledge is power, guard it well", "Let faith trample reason", "Hope is the first step on the road to disappointment", "Only in death does duty end", "The Emperor protects", "The Emperor knows, the Emperor is watching", "Duty demands sacrifice", "Faith leaves no room for doubt", "Ignorance is thy best defence", "To question is to doubt", "Truth begets hatred", "Understanding weakens the will to act", "War is the only diplomacy", "You are not required to think; only to act", "A dagger in the dark is worth a thousand swords at dawn", "Death is a craft, practice it well", "Mercy is a disease; intolerance is the cure", "Life is fleeting; duty is eternal", "The wise have much to fear; the ignorant are blessed with courage", "A coward's only reward is to live in fear another day", "No price is too great for victory", "Forget not; forgive nothing", "The path to victory begins with hatred", "There can be no peace among the stars", "The truth is terrible to bear", "Faith. Honour. Vigilance.", "Your weapon is your only salvation"]);
+const items=raw.trim().split('\n').map((en,i)=>({en,zh:translations[en]||'',n:i+1,c:CM[i],orig:ORIG.has(en)}));
+{const byC={};items.forEach(x=>{(byC[x.c]=byC[x.c]||[]).push(x)});Object.values(byC).forEach(g=>g.sort((a,b)=>a.n-b.n).forEach((x,i)=>x.v=i+1))}
+const q=document.getElementById('q'), sort=document.getElementById('sort'), list=document.getElementById('list');
+function esc(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function render(){let term=q.value.trim().toLowerCase(),a=items.filter(x=>x.en.toLowerCase().includes(term)||(x.zh||'').toLowerCase().includes(term));if(sort.value==='chap')a.sort((x,y)=>x.c-y.c||x.v-y.v);if(sort.value==='az')a.sort((x,y)=>x.en.localeCompare(y.en));if(sort.value==='za')a.sort((x,y)=>y.en.localeCompare(x.en));document.getElementById('shown').textContent=a.length;let lastC=0,html='';for(const x of a){if(sort.value==='chap'&&x.c!==lastC){lastC=x.c;html+=`<div class="chap"><div class="rule"></div><div class="l1">LIBER ${ORD[x.c-1]} · CAPVT ${RN[x.c-1]}</div><div class="l2">卷${CN[x.c-1]} · ${CH[x.c-1][1]}</div><div class="l3">${CH[x.c-1][0]}</div><div class="l4">✠</div></div>`}html+=`<article class="quote"><div class="num">${x.c}:${x.v}</div><div><button class="copy" data-en="${esc(x.en)}">复制原文</button><div class="en">${esc(x.en)}</div>${x.zh?`<div class="zh">${esc(x.zh)}</div>`:''}<div class="tag">${x.orig?'★ 原版意译':'◇ 补全意译'}</div></div></article>`}list.innerHTML=html||'<div class="empty">未找到匹配的档案条目。</div>'}
+list.addEventListener('click',e=>{const b=e.target.closest('.copy');if(!b)return;const t=b.dataset.en,done=()=>{b.textContent='已复制';setTimeout(()=>b.textContent='复制原文',1500)};const fb=()=>{const ta=document.createElement('textarea');ta.value=t;ta.style.cssText='position:fixed;opacity:0';document.body.appendChild(ta);ta.focus();ta.select();try{ta.setSelectionRange(0,t.length);document.execCommand('copy')}catch(e){}ta.remove();done()};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done).catch(fb)}else fb()});
+q.addEventListener('input',render);sort.addEventListener('change',render);render();
+</script></body></html>
